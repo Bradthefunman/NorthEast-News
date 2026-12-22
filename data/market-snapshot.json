@@ -1,23 +1,23 @@
 {
-  "asOf": "2026-12-21T21:19:36Z",
+  "asOf": "2026-12-22T19:41:16Z",
   "items": [
     {
       "name": "Dow Jones",
-      "value": 49799.83,
-      "change": "+225.20 (+0.45%)",
-      "direction": "up"
+      "value": 49712.57,
+      "change": "\u221287.26 (\u22120.17%)",
+      "direction": "down"
     },
     {
       "name": "S&P 500",
-      "value": 7349.16,
-      "change": "+47.83 (+0.66%)",
-      "direction": "up"
+      "value": 7307.28,
+      "change": "\u221241.88 (\u22120.57%)",
+      "direction": "down"
     },
     {
       "name": "Nasdaq",
-      "value": 25017.28,
-      "change": "+129.10 (+0.52%)",
-      "direction": "up"
+      "value": 24723.35,
+      "change": "\u2212293.94 (\u22121.18%)",
+      "direction": "down"
     }
   ],
   "disclaimer": "Yahoo Finance chart feed; quotes may be delayed and can show the last market close when markets are closed."
