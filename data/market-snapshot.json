@@ -1,22 +1,22 @@
 {
-  "asOf": "2026-12-22T19:41:16Z",
+  "asOf": "2026-12-22T23:56:55Z",
   "items": [
     {
       "name": "Dow Jones",
-      "value": 49712.57,
-      "change": "\u221287.26 (\u22120.17%)",
+      "value": 49781.23,
+      "change": "\u221218.60 (\u22120.04%)",
       "direction": "down"
     },
     {
       "name": "S&P 500",
-      "value": 7307.28,
-      "change": "\u221241.88 (\u22120.57%)",
+      "value": 7318.07,
+      "change": "\u221231.09 (\u22120.42%)",
       "direction": "down"
     },
     {
       "name": "Nasdaq",
-      "value": 24723.35,
-      "change": "\u2212293.94 (\u22121.18%)",
+      "value": 24745.98,
+      "change": "\u2212271.30 (\u22121.08%)",
       "direction": "down"
     }
   ],
